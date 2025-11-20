@@ -1,0 +1,17 @@
+`timescale 1ns / 1ps
+
+
+module enc_ham_code_testbench ;
+    reg [3:0] data ;
+    wire [6:0] enc_ham_data ;
+    Hamming_code_encoder UUT(data,enc_ham_data);
+    initial begin
+        #2  data=4'b0101;
+        #2  data=4'b0111;
+        #2  data=4'b0000;
+
+        #2 $stop;
+          
+    end
+
+endmodule
