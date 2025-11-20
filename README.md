@@ -4,45 +4,45 @@ Hamming Code Encoder–Decoder (Verilog)
 
 This project implements a Hamming(7,4) Encoder and Decoder in Verilog. It is capable of:
 
-Encoding 4-bit data into a 7-bit Hamming code
+*Encoding 4-bit data into a 7-bit Hamming code
 
-Detecting and correcting single-bit errors
+*Detecting and correcting single-bit errors
 
-Identifying error positions using the syndrome
+*Identifying error positions using the syndrome
 
-Recovering the original data even if one bit gets flipped
+*Recovering the original data even if one bit gets flipped
 
 The project contains:
 
 ✔ Hamming Encoder Module
 
-Takes 4-bit input data
+1 Takes 4-bit input data
 
-Generates 3 parity bits
+2 Generates 3 parity bits
 
-Produces a 7-bit encoded output
+3 Produces a 7-bit encoded output
 
-Follows even-parity Hamming code logic
+4 Follows even-parity Hamming code logic
 
-Useful for communication systems and memory protection
+5 Useful for communication systems and memory protection
 
 ✔ Hamming Decoder Module
 
-Accepts a 7-bit encoded input (possibly corrupted)
+1 Accepts a 7-bit encoded input (possibly corrupted)
 
-Computes syndrome bits
+2 Computes syndrome bits
 
-Detects which bit is wrong
+3 Detects which bit is wrong
 
-Corrects the wrong bit (single-bit error correction)
+4 Corrects the wrong bit (single-bit error correction)
 
-Extracts final 4-bit corrected data
+5 Extracts final 4-bit corrected data
 
 ✔ Separate Testbenches
 
-encoder_tb.v → Simulates the encoder
+# encoder_tb.v → Simulates the encoder
 
-decoder_tb.v → Simulates the decoder
+# decoder_tb.v → Simulates the decoder
 
 Both testbenches are designed for Vivado XSIM and show waveform-level behavior.
 
@@ -50,28 +50,29 @@ Both testbenches are designed for Vivado XSIM and show waveform-level behavior.
 
 The encoder testbench verifies:
 
-Correct parity generation
+1 Correct parity generation
 
-Correct 7-bit output
+2 Correct 7-bit output
 
-The decoder testbench verifies:
+3 The decoder testbench verifies:
 
-Error detection
+4 Error detection
 
-Error correction
+5 Error correction
 
-Proper syndrome calculation
+6 Proper syndrome calculation
 
-Corrected data output
+7 Corrected data output
 
 🌟 What You Can Learn From This Project
 
-How error detection and correction works in hardware
+* How error detection and correction works in hardware
 
-How Hamming codes protect data
+* How Hamming codes protect data
 
-How to write clean, modular Verilog code
+* How to write clean, modular Verilog code
 
-How to build and run separate testbenches in Vivado
+* How to build and run separate testbenches in Vivado
 
-How syndrome bits trace the exact position of the error
+* How syndrome bits trace the exact position of the error
+  
